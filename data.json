@@ -43,11 +43,11 @@
                         "chart_type": "range-plot"
                   }
             ],
+            "series": "Domestic abuse victim characteristics, England and Wales",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "crimeandjustice",
-            "subtopic": null,
-            "series": "Domestic abuse victim characteristics, England and Wales",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/domesticabuseinenglandandwalesoverview/november2026",
