@@ -1,5 +1,22 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualsmallareapopulationestimates/mid2025revisedmid2022tomid2024",
+            "release_date": "2026-12-01",
+            "title": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024",
+            "edition": null,
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3694/fig01/index.html",
+                        "chart_type": "clustered-bar-chart"
+                  }
+            ],
+            "theme": "peoplepopulationandcommunity",
+            "topic": "populationandmigration",
+            "subtopic": "populationestimates",
+            "series": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024",
+            "latest": true
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/articles/ukinclusiveincome/2005to2025",
             "release_date": "2026-11-27",
             "title": "Inclusive wealth and income accounts, UK: 2005 to 2025",
@@ -80,11 +97,11 @@
                         "chart_type": "stacked-horizontal-bar-chart"
                   }
             ],
+            "series": "Domestic abuse in England and Wales overview",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "crimeandjustice",
-            "subtopic": null,
-            "series": "Domestic abuse in England and Wales overview",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/regionalandsubregionallabourproductivityuk/2024",
