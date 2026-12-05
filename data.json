@@ -1,5 +1,109 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/methodologies/impactofweatheronconsumerandbusinessspendingukmethodology",
+            "release_date": "2026-12-04",
+            "title": "Impact of weather on consumer and business spending, UK, methodology",
+            "edition": null,
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3700/fig02/index.html",
+                        "chart_type": "line-chart"
+                  }
+            ],
+            "theme": "economy",
+            "topic": "economicoutputandproductivity",
+            "subtopic": "productivitymeasures",
+            "series": "Impact of weather on consumer and business spending, UK, methodology",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/methodologies/calculatingsmoothedseasonallyadjustedestimatesattheons",
+            "release_date": "2026-12-04",
+            "title": "Calculating smoothed seasonally adjusted estimates at the ONS",
+            "edition": null,
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3701/fig01/index.html",
+                        "chart_type": "line-chart"
+                  },
+                  {
+                        "url": "/visualisations/dvc3701/fig02/index.html",
+                        "chart_type": "stacked-bar-chart"
+                  },
+                  {
+                        "url": "/visualisations/econgloss/widget_gloss/index.html",
+                        "chart_type": null
+                  }
+            ],
+            "theme": "economy",
+            "topic": "grossdomesticproductgdp",
+            "subtopic": null,
+            "series": "Calculating smoothed seasonally adjusted estimates at the ONS",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/investmentinintangibleassetsintheuk/2024",
+            "release_date": "2026-12-04",
+            "title": "Investment in intangible assets in the UK: 2024",
+            "edition": "2024",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3691/fig06/index.html",
+                        "chart_type": "bar-chart-with-dropdown"
+                  },
+                  {
+                        "url": "/visualisations/dvc3691/fig07/index.html",
+                        "chart_type": "clustered-bar-chart"
+                  },
+                  {
+                        "url": "/visualisations/dvc3691/fig08/index.html",
+                        "chart_type": "clustered-bar-chart"
+                  },
+                  {
+                        "url": "/visualisations/econgloss/widget_gloss/index.html",
+                        "chart_type": null
+                  }
+            ],
+            "theme": "economy",
+            "topic": "economicoutputandproductivity",
+            "subtopic": "productivitymeasures",
+            "series": "Investment in intangible assets in the UK",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/articles/impactofweatheronconsumerandbusinessspendinguk/2019to2025",
+            "release_date": "2026-12-04",
+            "title": "Impact of weather on consumer and business spending, UK  :  2019 to 2025",
+            "edition": "2019 to 2025",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3699/fig01/index.html",
+                        "chart_type": "line-chart"
+                  },
+                  {
+                        "url": "/visualisations/dvc3699/fig02/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals"
+                  },
+                  {
+                        "url": "/visualisations/dvc3699/fig03/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals"
+                  },
+                  {
+                        "url": "/visualisations/dvc3699/fig04/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals"
+                  },
+                  {
+                        "url": "/visualisations/dvc3699/fig05/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals"
+                  }
+            ],
+            "theme": "economy",
+            "topic": "economicoutputandproductivity",
+            "subtopic": "output",
+            "series": "Impact of weather on consumer and business spending, UK",
+            "latest": true
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualsmallareapopulationestimates/mid2025revisedmid2022tomid2024",
             "release_date": "2026-12-01",
             "title": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024",
@@ -27,11 +131,11 @@
                         "chart_type": "bar-chart"
                   }
             ],
+            "series": "Inclusive wealth and income accounts, UK",
+            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "output",
-            "series": "Inclusive wealth and income accounts, UK",
-            "latest": true
+            "subtopic": "output"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/domesticabusevictimcharacteristicsenglandandwales/yearendingmarch2026",
@@ -5067,7 +5171,7 @@
                   }
             ],
             "series": "Investment in intangible assets in the UK",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
             "subtopic": "productivitymeasures"
