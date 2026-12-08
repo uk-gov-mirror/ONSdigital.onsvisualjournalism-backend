@@ -1,5 +1,30 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/economy/environmentalaccounts/bulletins/uknaturalcapitalaccounts/1998to2024",
+            "release_date": "2026-12-07",
+            "title": "UK natural capital accounts:  1998 to 2024",
+            "edition": "1998 to 2024",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3679/fig03/index.html",
+                        "chart_type": "small-multiple-line-chart-multiline"
+                  },
+                  {
+                        "url": "/visualisations/dvc3679/fig05/index.html",
+                        "chart_type": "small-multiple-bar-chart"
+                  },
+                  {
+                        "url": "/visualisations/dvc3679/fig08/index.html",
+                        "chart_type": null
+                  }
+            ],
+            "theme": "economy",
+            "topic": "environmentalaccounts",
+            "subtopic": null,
+            "series": "UK natural capital accounts",
+            "latest": true
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/methodologies/impactofweatheronconsumerandbusinessspendingukmethodology",
             "release_date": "2026-12-04",
             "title": "Impact of weather on consumer and business spending, UK, methodology",
@@ -114,11 +139,11 @@
                         "chart_type": "clustered-bar-chart"
                   }
             ],
+            "series": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "populationandmigration",
-            "subtopic": "populationestimates",
-            "series": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024",
-            "latest": true
+            "subtopic": "populationestimates"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/articles/ukinclusiveincome/2005to2025",
@@ -5133,7 +5158,7 @@
                   }
             ],
             "series": "UK natural capital accounts",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "environmentalaccounts",
             "subtopic": null
