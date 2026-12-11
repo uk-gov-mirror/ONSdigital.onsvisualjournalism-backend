@@ -1,5 +1,34 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/lifeexpectancyforlocalareasoftheuk/between2001to2003and2023to2025",
+            "release_date": "2026-12-10",
+            "title": "Life expectancy for local areas of the UK: between 2001 to 2003 and 2023 to 2025",
+            "edition": "between 2001 to 2003 and 2023 to 2025",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3687/fig01/index.html",
+                        "chart_type": "range-plot-with-confidence-intervals"
+                  },
+                  {
+                        "url": "/visualisations/dvc3687/fig02/index.html",
+                        "chart_type": "choropleth"
+                  },
+                  {
+                        "url": "/visualisations/dvc3687/fig03/index.html",
+                        "chart_type": "small-multiple-line-chart-multiline"
+                  },
+                  {
+                        "url": "/visualisations/dvc3687/fig04/index.html",
+                        "chart_type": "small-multiple-clustered-bar-chart"
+                  }
+            ],
+            "theme": "peoplepopulationandcommunity",
+            "topic": "healthandsocialcare",
+            "subtopic": "healthandlifeexpectancies",
+            "series": "Life expectancy for local areas of the UK",
+            "latest": true
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/economy/environmentalaccounts/bulletins/uknaturalcapitalaccounts/1998to2024",
             "release_date": "2026-12-07",
             "title": "UK natural capital accounts:  1998 to 2024",
