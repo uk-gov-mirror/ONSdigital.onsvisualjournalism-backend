@@ -179,11 +179,11 @@
                         "chart_type": null
                   }
             ],
+            "series": "Calculating smoothed seasonally adjusted estimates at the ONS",
+            "latest": true,
             "theme": "economy",
             "topic": "grossdomesticproductgdp",
-            "subtopic": null,
-            "series": "Calculating smoothed seasonally adjusted estimates at the ONS",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/investmentinintangibleassetsintheuk/2024",
@@ -208,11 +208,11 @@
                         "chart_type": null
                   }
             ],
-            "series": "Investment in intangible assets in the UK",
-            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "productivitymeasures"
+            "subtopic": "productivitymeasures",
+            "series": "Investment in intangible assets in the UK",
+            "latest": true
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/articles/impactofweatheronconsumerandbusinessspendinguk/2019to2025",
