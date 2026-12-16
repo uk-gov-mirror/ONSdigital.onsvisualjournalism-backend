@@ -154,11 +154,11 @@
                         "chart_type": "line-chart"
                   }
             ],
-            "series": "Impact of weather on consumer and business spending, UK, methodology",
-            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "productivitymeasures"
+            "subtopic": "productivitymeasures",
+            "series": "Impact of weather on consumer and business spending, UK, methodology",
+            "latest": true
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/methodologies/calculatingsmoothedseasonallyadjustedestimatesattheons",
@@ -208,11 +208,11 @@
                         "chart_type": null
                   }
             ],
+            "series": "Investment in intangible assets in the UK",
+            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "productivitymeasures",
-            "series": "Investment in intangible assets in the UK",
-            "latest": true
+            "subtopic": "productivitymeasures"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/articles/impactofweatheronconsumerandbusinessspendinguk/2019to2025",
