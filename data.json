@@ -192,11 +192,11 @@
                         "chart_type": "choropleth"
                   }
             ],
+            "series": "Private rental affordability, England, Wales and Northern Ireland",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "housing",
-            "subtopic": null,
-            "series": "Private rental affordability, England, Wales and Northern Ireland",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/articles/labourforcesurveyqualityupdate/december2026",
