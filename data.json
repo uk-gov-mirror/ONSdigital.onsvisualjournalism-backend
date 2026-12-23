@@ -1,5 +1,85 @@
 [
       {
+            "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/businessinvestment/julytoseptember2026revisedresults",
+            "release_date": "2026-12-22",
+            "title": "Business investment in the UK: July to September 2026 revised results",
+            "edition": null,
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3719/fig01/index.html",
+                        "chart_type": "line-chart"
+                  },
+                  {
+                        "url": "/visualisations/dvc3719/fig04/index.html",
+                        "chart_type": "line-chart"
+                  },
+                  {
+                        "url": "/visualisations/econgloss/widget_gloss/index.html",
+                        "chart_type": null
+                  }
+            ],
+            "theme": "economy",
+            "topic": "grossdomesticproductgdp",
+            "subtopic": null,
+            "series": "Business investment in the UK: July to September 2026 revised results",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/quarterlysectoraccounts/julytoseptember2026",
+            "release_date": "2026-12-22",
+            "title": "Quarterly sector accounts, UK: July to September 2026",
+            "edition": "July to September 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/econgloss/widget_gloss/index.html",
+                        "chart_type": null
+                  }
+            ],
+            "theme": "economy",
+            "topic": "nationalaccounts",
+            "subtopic": "uksectoraccounts",
+            "series": "Quarterly sector accounts, UK",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/balanceofpayments/julytoseptember2026",
+            "release_date": "2026-12-22",
+            "title": "Balance of payments, UK: July to September 2026",
+            "edition": "July to September 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/dvc3720/fig03/index.html",
+                        "chart_type": "bar-chart"
+                  },
+                  {
+                        "url": "/visualisations/pinkgloss/pinkbook_gloss/index.html",
+                        "chart_type": null
+                  }
+            ],
+            "theme": "economy",
+            "topic": "nationalaccounts",
+            "subtopic": "balanceofpayments",
+            "series": "Balance of payments, UK",
+            "latest": true
+      },
+      {
+            "doc_uri": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026",
+            "release_date": "2026-12-22",
+            "title": "GDP quarterly national accounts, UK: July to September 2026",
+            "edition": "July to September 2026",
+            "vis": [
+                  {
+                        "url": "/visualisations/econgloss/widget_gloss/index.html",
+                        "chart_type": null
+                  }
+            ],
+            "theme": "economy",
+            "topic": "grossdomesticproductgdp",
+            "subtopic": null,
+            "series": "GDP quarterly national accounts, UK",
+            "latest": true
+      },
+      {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/measuringprogresswellbeingandbeyondgdpintheuk/december2026",
             "release_date": "2026-12-18",
             "title": "Beyond GDP insights, UK headline measures of National Well-being: December 2026",
@@ -18,11 +98,11 @@
                         "chart_type": "range-arrow-dot-bar-reference-plot"
                   }
             ],
+            "series": "Beyond GDP insights, UK headline measures of National Well-being",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "wellbeing",
-            "subtopic": null,
-            "series": "Beyond GDP insights, UK headline measures of National Well-being",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/reasonforinternationalmigrationinternationalstudentsupdate/december2026",
@@ -51,11 +131,11 @@
                         "chart_type": "grouped-stacked-bar-chart"
                   }
             ],
+            "series": "Reason for international migration, international students update",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "populationandmigration",
-            "subtopic": "internationalmigration",
-            "series": "Reason for international migration, international students update",
-            "latest": true
+            "subtopic": "internationalmigration"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/bulletins/economicactivityandsocialchangeintheukrealtimeindicators/17december2026",
@@ -76,11 +156,11 @@
                         "chart_type": null
                   }
             ],
+            "series": "Economic activity and social change in the UK, real-time indicators",
+            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "output",
-            "series": "Economic activity and social change in the UK, real-time indicators",
-            "latest": true
+            "subtopic": "output"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/publicopinionsandsocialtrendsgreatbritain/november2026",
@@ -101,11 +181,11 @@
                         "chart_type": "grouped-stacked-bar-chart"
                   }
             ],
+            "series": "Public opinions and social trends, Great Britain",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "wellbeing",
-            "subtopic": null,
-            "series": "Public opinions and social trends, Great Britain",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/methodologies/preliminarycurrentpriceestimatesofukownaccountdataassets2011to2024",
@@ -138,11 +218,11 @@
                         "chart_type": "small-multiple-line-chart-focus"
                   }
             ],
+            "series": "Preliminary current price estimates of UK own-account data assets",
+            "latest": true,
             "theme": "economy",
             "topic": "economicoutputandproductivity",
-            "subtopic": "output",
-            "series": "Preliminary current price estimates of UK own-account data assets",
-            "latest": true
+            "subtopic": "output"
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
@@ -2484,7 +2564,7 @@
                   }
             ],
             "series": "Quarterly sector accounts, UK",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "nationalaccounts",
             "subtopic": "uksectoraccounts"
@@ -2526,7 +2606,7 @@
                   }
             ],
             "series": "GDP quarterly national accounts, UK",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "grossdomesticproductgdp",
             "subtopic": null
@@ -2547,7 +2627,7 @@
                   }
             ],
             "series": "Balance of payments, UK",
-            "latest": true,
+            "latest": false,
             "theme": "economy",
             "topic": "nationalaccounts",
             "subtopic": "balanceofpayments"
