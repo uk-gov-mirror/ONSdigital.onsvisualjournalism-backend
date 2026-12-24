@@ -131,11 +131,11 @@
                         "chart_type": "grouped-stacked-bar-chart"
                   }
             ],
-            "series": "Reason for international migration, international students update",
-            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "populationandmigration",
-            "subtopic": "internationalmigration"
+            "subtopic": "internationalmigration",
+            "series": "Reason for international migration, international students update",
+            "latest": true
       },
       {
             "doc_uri": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/bulletins/economicactivityandsocialchangeintheukrealtimeindicators/17december2026",
