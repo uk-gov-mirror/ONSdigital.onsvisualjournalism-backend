@@ -98,11 +98,11 @@
                         "chart_type": "range-arrow-dot-bar-reference-plot"
                   }
             ],
+            "series": "Beyond GDP insights, UK headline measures of National Well-being",
+            "latest": true,
             "theme": "peoplepopulationandcommunity",
             "topic": "wellbeing",
-            "subtopic": null,
-            "series": "Beyond GDP insights, UK headline measures of National Well-being",
-            "latest": true
+            "subtopic": null
       },
       {
             "doc_uri": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/articles/reasonforinternationalmigrationinternationalstudentsupdate/december2026",
